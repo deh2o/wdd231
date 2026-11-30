@@ -6,7 +6,7 @@
 
     <meta
       name="description"
-      content="Connect with Abakaliki businesses, discover community events, explore opportunities, and support economic growth in Ebonyi State, Nigeria."
+      content="Explore the Abakaliki Chamber of Commerce website. Discover local businesses, services, and membership opportunities in Abakaliki, Ebonyi State."
     />
 
     <meta name="author" content="Agha Idam Walter" />
@@ -17,23 +17,22 @@
     <meta property="og:title" content="Abakaliki Chamber of Commerce | Home" />
     <meta
       property="og:description"
-      content="Connect with businesses, discover events, and explore opportunities in Abakaliki, Ebonyi State, Nigeria."
+      content="Discover businesses and services in Abakaliki, Ebonyi State, Nigeria."
     />
     <meta
       property="og:image"
       content="https://deh2o.github.io/wdd231/chamber/images/social-preview-2.jpeg"
     />
-    <meta
-      property="og:url"
-      content="https://deh2o.github.io/wdd231/chamber/index.html"
-    />
+    <meta property="og:url" content="https://deh2o.github.io/wdd231/chamber/" />
     <meta property="og:type" content="website" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      href="https://googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      media="print"
       rel="stylesheet"
+      onload="this.media = 'all'"
     />
 
     <!-- Favicon -->
@@ -42,7 +41,11 @@
     <!-- Stylesheets: normalize first -->
     <link rel="stylesheet" href="styles/normalize.css" />
     <link rel="stylesheet" href="styles/small.css" />
-    <link rel="stylesheet" href="styles/larger.css" />
+    <link
+      rel="stylesheet"
+      href="styles/larger.css"
+      media="(min-width: 768px)"
+    />
 
     <!-- JavaScript -->
     <script src="scripts/navigation.js" defer></script>
@@ -73,13 +76,10 @@
         </button>
 
         <nav id="navigation" aria-label="Main navigation">
-          <a href="index.html" class="active" aria-current="page">Home</a>
+          <a href="#" class="active" aria-current="page">Home</a>
           <a href="discover.html">Discover</a>
           <a href="directory.html">Directory</a>
           <a href="join.html">Join</a>
-          <a href="about.html">About</a>
-          <a href="podcast.html">Podcast</a>
-          <a href="events.html">Events</a>
         </nav>
       </div>
     </header>

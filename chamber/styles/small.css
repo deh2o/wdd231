@@ -319,6 +319,7 @@ button:focus-visible {
   height: auto;
   min-height: 300px;
   object-fit: cover;
+  
 }
 
 .hero-content {
@@ -329,7 +330,7 @@ button:focus-visible {
   justify-content: center;
   padding: 1.5rem;
   background: linear-gradient(
-    var(--text-color),
+    color-mix(in srgb, var(--text-color) 20%, transparent),
     var(--text-color)
   );
   color: white;
