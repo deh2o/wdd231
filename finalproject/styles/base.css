@@ -8,7 +8,7 @@
     --orange: #D97706;
     --light-gray: #F4F6F8;
     --charcoal: #202B36;
-    --white: #FFFFFF;
+    --whites: #FFFFFF;
     --border: #D9E0E5;
     --orange-dark: #995000;
 }
@@ -27,7 +27,7 @@ body {
     margin: 0;
     font-family: "DM Sans", Arial, sans-serif;
     color: var(--charcoal);
-    background-color: var(--white);
+    background-color: var(--whites);
     line-height: 1.6;
 }
 
@@ -66,7 +66,7 @@ a {
 
 header {
     background-color: var(--navy);
-    color: var(--white);
+    color: var(--whites);
 }
 
 .header-content {
@@ -83,7 +83,7 @@ header {
     display: flex;
     align-items: center;
     gap: 0.7rem;
-    color: var(--white);
+    color: var(--whites);
 }
 
 .site-logo:hover {
@@ -121,7 +121,7 @@ header {
     width: 42px;
     height: 42px;
     padding: 8px;
-    border: 1px solid var(--white);
+    border: 1px solid var(--whites);
     border-radius: 4px;
     background: transparent;
     cursor: pointer;
@@ -132,7 +132,7 @@ header {
     display: block;
     width: 100%;
     height: 2px;
-    background-color: var(--white);
+    background-color: var(--whites);
 }
 
 /* Navigation links */
@@ -151,7 +151,7 @@ nav.open {
 nav a {
     display: block;
     padding: 0.8rem 0.5rem;
-    color: var(--white);
+    color: var(--whites);
     border-top: 1px solid var(--navy);
 }
 
@@ -179,7 +179,7 @@ nav a.active {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    color: var(--white);
+    color: var(--whites);
 }
 
 .hero-content {
@@ -244,12 +244,12 @@ nav a.active {
 }
 
 .button-outline {
-    border-color: var(--white);
+    border-color: var(--whites);
     color: var(--white);
 }
 
 .button-outline:hover {
-    background-color: var(--white);
+    background-color: var(--whites);
     color: var(--navy);
 }
 
@@ -314,7 +314,7 @@ nav a.active {
 
 .topic-item {
     padding: 1.5rem;
-    background-color: var(--white);
+    background-color: var(--whites);
     border: 1px solid var(--border);
     border-radius: 5px;
 }
@@ -353,7 +353,7 @@ nav a.active {
     border: 1px solid var(--border);
     border-left: 4px solid var(--orange);
     border-radius: 4px;
-    background-color: var(--white);
+    background-color: var(--whites);
 }
 
 .resource-card h3 {
@@ -411,7 +411,7 @@ nav a.active {
     padding: 0.75rem;
     border: 1px solid var(--border);
     border-radius: 4px;
-    background-color: var(--white);
+    background-color: var(--whites);
     color: var(--charcoal);
 }
 
@@ -427,7 +427,7 @@ nav a.active {
 
 footer {
     background-color: var(--navy);
-    color: var(--white);
+    color: var(--whites);
     padding: 2.5rem 1.2rem 1rem;
 }
 
@@ -439,7 +439,7 @@ footer {
 }
 
 .footer-brand {
-    color: var(--white);
+    color: var(--whites);
     font-size: 1.1rem;
     font-weight: 700;
 }
@@ -456,7 +456,7 @@ footer {
 
 .footer-links a,
 .footer-bottom a {
-    color: var(--white);
+    color: var(--whites);
 }
 
 .footer-bottom {
@@ -541,7 +541,7 @@ footer {
     grid-column: 1 / -1;
     text-align: center;
     padding: 1.5rem;
-    background-color: var(--white);
+    background-color: var(--whites);
     border-radius: 8px;
     color: var(--charcoal);
 }

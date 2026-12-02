@@ -35,7 +35,7 @@
 
     nav a:hover,
     nav a.active {
-    color: var(--white);
+    color: var(--whites);
     border-bottom-color: var(--orange);
     }
 
