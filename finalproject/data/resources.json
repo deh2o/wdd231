@@ -1,0 +1,129 @@
+
+[
+  {
+    "id": 1,
+    "title": "Introduction to Data Analytics",
+    "category": "Digital Skills",
+    "description": "Understand how data is collected, organised and analysed to support better decisions in the oil and gas industry.",
+    "link": "digital-skills.html#data-analytics"
+  },
+  {
+    "id": 2,
+    "title": "Python Programming Basics",
+    "category": "Digital Skills",
+    "description": "Learn the basics of Python and how programming can be used for data processing, automation and everyday technical tasks.",
+    "link": "digital-skills.html#python-programming"
+  },
+  {
+    "id": 3,
+    "title": "Introduction to SQL",
+    "category": "Digital Skills",
+    "description": "Explore how SQL is used to store, retrieve and manage information in databases.",
+    "link": "digital-skills.html#sql"
+  },
+  {
+    "id": 4,
+    "title": "Understanding Industrial Automation",
+    "category": "Digital Skills",
+    "description": "Discover how automated systems help monitor equipment and support industrial operations.",
+    "link": "digital-skills.html#automation"
+  },
+  {
+    "id": 5,
+    "title": "Introduction to Cloud Computing",
+    "category": "Digital Skills",
+    "description": "Learn how cloud platforms support data storage, computing and collaboration in modern organisations.",
+    "link": "digital-skills.html#cloud-computing"
+  },
+  {
+    "id": 6,
+    "title": "Understanding Industrial IoT",
+    "category": "Digital Skills",
+    "description": "Explore how connected sensors and devices collect information from industrial equipment and operations.",
+    "link": "digital-skills.html#industrial-iot"
+  },
+  {
+    "id": 7,
+    "title": "Data Engineering in Oil and Gas",
+    "category": "Technology Careers",
+    "description": "Discover how data engineers build systems that collect, process and organise information for industrial use.",
+    "link": "digital-skills.html#data-engineering"
+  },
+  {
+    "id": 8,
+    "title": "Careers in Software Development",
+    "category": "Technology Careers",
+    "description": "Explore how software developers create applications and digital solutions for energy and industrial businesses.",
+    "link": "digital-skills.html#software-development"
+  },
+  {
+    "id": 9,
+    "title": "Introduction to Cybersecurity",
+    "category": "Digital Skills",
+    "description": "Understand common digital security risks and the importance of protecting industrial information and systems.",
+    "link": "digital-skills.html#cybersecurity"
+  },
+  {
+    "id": 10,
+    "title": "Understanding Workplace Hazards",
+    "category": "Workplace Safety",
+    "description": "Learn about common workplace hazards and why identifying potential risks is important before work begins.",
+    "link": "safety.html#workplace-hazards"
+  },
+  {
+    "id": 11,
+    "title": "Personal Protective Equipment",
+    "category": "Workplace Safety",
+    "description": "Understand the purpose of personal protective equipment and why appropriate PPE matters in industrial workplaces.",
+    "link": "safety.html#personal-protective-equipment"
+  },
+  {
+    "id": 12,
+    "title": "Introduction to Risk Assessment",
+    "category": "Workplace Safety",
+    "description": "Explore the basic process of identifying hazards, considering risks and deciding on suitable control measures.",
+    "link": "safety.html#risk-assessment"
+  },
+  {
+    "id": 13,
+    "title": "Fire Safety Awareness",
+    "category": "Workplace Safety",
+    "description": "Learn basic fire prevention principles, fire hazard awareness and the importance of following emergency procedures.",
+    "link": "safety.html#fire-safety"
+  },
+  {
+    "id": 14,
+    "title": "Working at Heights",
+    "category": "Workplace Safety",
+    "description": "Understand why working at heights requires proper planning, fall prevention measures and appropriate training.",
+    "link": "safety.html#working-at-heights"
+  },
+  {
+    "id": 15,
+    "title": "Permit to Work Systems",
+    "category": "Workplace Safety",
+    "description": "Learn the purpose of permit to work systems and how they help manage risks during potentially hazardous activities.",
+    "link": "safety.html#permit-to-work"
+  },
+  {
+    "id": 16,
+    "title": "Emergency Response Awareness",
+    "category": "Workplace Safety",
+    "description": "Understand the importance of emergency planning, communication and following established response procedures.",
+    "link": "safety.html#emergency-response"
+  },
+  {
+    "id": 17,
+    "title": "Environmental Awareness",
+    "category": "Workplace Safety",
+    "description": "Explore basic environmental responsibilities, pollution prevention and responsible industrial practices.",
+    "link": "safety.html#environmental-awareness"
+  },
+  {
+    "id": 18,
+    "title": "Communication and Safety Reporting",
+    "category": "Workplace Safety",
+    "description": "Understand why clear communication and timely reporting of hazards and incidents contribute to safer workplaces.",
+    "link": "safety.html#safety-reporting"
+  }
+]

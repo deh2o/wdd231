@@ -1,0 +1,142 @@
+
+/* --------------------------------
+   Larger screen layouts
+----------------------------------- */
+
+@media screen and (min-width: 700px) {
+
+    /* Header and navigation */
+
+    .header-content {
+        flex-wrap: nowrap;
+        gap: 2rem;
+        padding: 1rem 1.5rem;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-end;
+        align-items: center;
+        width: auto;
+        margin: 0;
+        gap: 0.5rem;
+    }
+
+    nav a {
+        padding: 0.7rem 0.9rem;
+        border: none;
+        border-bottom: 2px solid transparent;
+    }
+
+    nav a:hover,
+    nav a.active {
+        color: var(--navy);
+        border-bottom-color: var(--orange);
+    }
+
+    /* Hero section */
+
+    .hero {
+        min-height: 520px;
+    }
+
+    .hero-content {
+        padding: 4rem 2rem;
+    }
+
+    .hero-description {
+        font-size: 1.1rem;
+    }
+
+    /* Welcome section */
+
+    .welcome-section {
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+        gap: 3rem;
+        padding: 4rem 2rem;
+    }
+
+    /* Topic cards */
+
+    .topic-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .topics-section {
+        padding: 4rem 2rem;
+    }
+
+    /* Featured resources */
+
+    .featured-resources {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Suggestion form */
+
+    .suggestion-section {
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+        gap: 3rem;
+        padding: 4rem 2rem;
+    }
+
+    .suggestion-content,
+    .suggestion-form {
+        max-width: none;
+    }
+
+    /* Footer */
+
+    .footer-content {
+        grid-template-columns: 1.5fr 1fr;
+        gap: 2rem;
+    }
+
+    .footer-bottom {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Extra-wide desktop screens */
+
+@media screen and (min-width: 1100px) {
+
+    .hero-content {
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+    }
+
+    .featured-resources {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .welcome-section,
+    .topics-section,
+    .featured-section,
+    .suggestion-section {
+        padding-top: 4.5rem;
+        padding-bottom: 4.5rem;
+    }
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

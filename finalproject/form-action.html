@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Confirmation page for the Oilfield Digital and Safety Hub resource suggestion form."
+    />
+    <meta name="author" content="Oilfield Digital & Safety Hub" />
+
+    <meta
+      property="og:title"
+      content="Suggestion Received | Oilfield Digital & Safety Hub"
+    />
+    <meta
+      property="og:description"
+      content="Your learning resource suggestion has been received."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://deh2o.github.io/wdd231/finalproject/form-action.html"
+    />
+    <meta property="og:image" content="images/og-image.webp" />
+
+    <title>Suggestion Received | Oilfield Digital & Safety Hub</title>
+
+    <link rel="icon" href="images/favicon.svg" type="image/png" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/large.css" />
+
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/form.js" defer></script>
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="header-content">
+        <a href="index.html" class="site-logo">
+          <img
+            src="images/logo.png"
+            class="logo-mark"
+            alt="Oilfield Digital and Safety Hub logo"
+          />
+          <span class="logo-name">
+            <strong>Oilfield Hub</strong>
+            <small>Digital Skills &amp; Safety</small>
+          </span>
+        </a>
+
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+        >
+          ☰
+        </button>
+
+        <nav id="main-navigation" class="main-navigation">
+          <a href="index.html">Home</a>
+          <a href="digital-skills.html">Digital Skills</a>
+          <a href="safety.html">Workplace Safety</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="hero-label">THANK YOU</p>
+          <h1>Your Suggestion Has Been Received!</h1>
+          <p>
+            Thank you for helping us improve the Oilfield Digital & Safety Hub.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-padding">
+        <div class="section-heading">
+          <h2>Submission Details</h2>
+          <p>Here is the information you submitted.</p>
+        </div>
+
+        <div id="submission-details" class="resource-card">
+          <p>Loading your submission details...</p>
+        </div>
+
+        <div class="section-heading">
+          <a href="index.html" class="button button-primary">
+            Return to Homepage
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-content">
+        <p>
+          &copy; <span id="current-year"></span>
+          Oilfield Digital & Safety Hub
+        </p>
+        <a href="attributions.html">Attributions</a>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="author" content="Agha Idam Walter" />
+    <meta
+      name="description"
+      content="Explore programming, data analytics, automation, industrial technology and digital career opportunities in the oil and gas industry."
+    />
+
+    <meta
+      property="og:title"
+      content="Digital Skills | Oilfield Digital & Safety Hub"
+    />
+    <meta
+      property="og:description"
+      content="Explore digital skills and technology careers in the oil and gas industry."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="images/og-image.webp" />
+    <meta
+      property="og:url"
+      content="https://deh2o.github.io/wdd231/finalproject/digital-skills.html"
+    />
+
+    <title>Digital Skills | Oilfield Digital &amp; Safety Hub</title>
+
+    <link rel="icon" href="images/favicon.svg" type="image/png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/large.css" />
+
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/main.js" type="module"></script>
+  </head>
+
+  <body>
+    <header>
+      <div class="header-content">
+        <a href="index.html" class="site-logo">
+          <img
+            src="images/logo.png"
+            class="logo-mark"
+            alt="Oilfield Digital and Safety Hub logo"
+          />
+          <span class="logo-name">
+            <strong>Oilfield Hub</strong>
+            <small>Digital Skills &amp; Safety</small>
+          </span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav id="main-navigation" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="digital-skills.html" class="active" aria-current="page">
+            Digital Skills
+          </a>
+          <a href="safety.html">Workplace Safety</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">BUILD YOUR DIGITAL KNOWLEDGE</p>
+
+          <h1>Digital skills for the changing oil and gas industry.</h1>
+
+          <p class="hero-description">
+            Technology is becoming an important part of modern industrial
+            operations. Learn about programming, data, automation and other
+            digital tools that support the energy sector.
+          </p>
+
+          <div class="hero-links">
+            <a href="#digital-resources" class="button button-primary">
+              Explore Digital Skills
+            </a>
+
+            <a href="#career-resources" class="button button-outline">
+              Explore Technology Careers
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="welcome-section">
+        <div class="section-heading">
+          <p class="eyebrow">WHY DIGITAL SKILLS MATTER</p>
+          <h2>Technology is changing how the industry works.</h2>
+        </div>
+
+        <div class="welcome-content">
+          <p>
+            Oil and gas operations generate large amounts of information.
+            Digital tools help organisations collect, process and understand
+            this information to support their activities.
+          </p>
+
+          <p>
+            Skills such as programming, data analytics, database management and
+            automation can open opportunities for people interested in working
+            with technology in the energy sector.
+          </p>
+        </div>
+      </section>
+
+      <section class="featured-section" id="digital-resources">
+        <div class="section-heading">
+          <p class="eyebrow">LEARNING RESOURCES</p>
+          <h2>Explore digital skills</h2>
+          <p>
+            Start with these introductory topics and build your understanding of
+            digital technology.
+          </p>
+        </div>
+
+        <div id="digital-resources-list" class="featured-resources">
+          <p>Loading digital skills resources...</p>
+        </div>
+      </section>
+
+      <section class="featured-section" id="career-resources">
+        <div class="section-heading">
+          <p class="eyebrow">CAREER OPPORTUNITIES</p>
+          <h2>Explore technology careers</h2>
+          <p>
+            Learn about some of the roles that connect software, data and
+            technology with industrial operations.
+          </p>
+        </div>
+
+        <div id="career-resources-list" class="featured-resources">
+          <p>Loading career resources...</p>
+        </div>
+      </section>
+
+      <section class="topics-section">
+        <div class="section-heading">
+          <p class="eyebrow">KEEP EXPLORING</p>
+          <h2>Technology and safety work together.</h2>
+          <p>
+            Digital knowledge is valuable, but understanding workplace
+            responsibilities is also important when preparing for the industry.
+          </p>
+          <a href="safety.html" class="button button-primary">
+            Explore Workplace Safety
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <div>
+          <a href="index.html" class="footer-brand">
+            Oilfield Digital &amp; Safety Hub
+          </a>
+          <p>
+            Learning about technology and safety in the oil and gas industry.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="safety.html">Workplace Safety</a>
+          <a href="attributions.html">Attributions</a>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; <span id="current-year"></span> Oilfield Digital &amp; Safety
+            Hub
+          </p>
+          <p>Created by Agha Idam Walter | WDD231</p>
+          <p><a href="#" id="video-link">Project Demonstration Video</a></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

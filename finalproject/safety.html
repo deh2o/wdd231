@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="author" content="Agha Idam Walter" />
+    <meta
+      name="description"
+      content="Explore introductory workplace safety topics, hazard awareness, personal protective equipment and risk management in the oil and gas industry."
+    />
+
+    <meta
+      property="og:title"
+      content="Workplace Safety | Oilfield Digital & Safety Hub"
+    />
+    <meta
+      property="og:description"
+      content="Learn about workplace hazards, PPE, risk assessment and safety awareness in the oil and gas industry."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="images/og-image.webp" />
+    <meta
+      property="og:url"
+      content="https://deh2o.github.io/wdd231/finalproject/safety.html"
+    />
+
+    <title>Workplace Safety | Oilfield Digital &amp; Safety Hub</title>
+
+    <link rel="icon" href="images/favicon.svg" type="image/png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/large.css" />
+
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/main.js" type="module"></script>
+  </head>
+
+  <body>
+    <header>
+      <div class="header-content">
+        <a href="index.html" class="site-logo">
+          <img
+            src="images/logo.png"
+            class="logo-mark"
+            alt="Oilfield Digital and Safety Hub logo"
+          />
+          <span class="logo-name">
+            <strong>Oilfield Hub</strong>
+            <small>Digital Skills &amp; Safety</small>
+          </span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav id="main-navigation" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="digital-skills.html">Digital Skills</a>
+          <a href="safety.html" class="active" aria-current="page">
+            Workplace Safety
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">SAFETY STARTS WITH AWARENESS</p>
+
+          <h1>A safer workplace begins with the right knowledge.</h1>
+
+          <p class="hero-description">
+            Oil and gas operations involve activities that require careful
+            planning and attention to safety. Learn about common workplace
+            hazards, risk awareness and basic safety responsibilities.
+          </p>
+
+          <div class="hero-links">
+            <a href="#safety-resources" class="button button-primary">
+              Explore Safety Topics
+            </a>
+
+            <a href="digital-skills.html" class="button button-outline">
+              Explore Digital Skills
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="welcome-section">
+        <div class="section-heading">
+          <p class="eyebrow">UNDERSTANDING WORKPLACE SAFETY</p>
+          <h2>Safety is everyone's responsibility.</h2>
+        </div>
+
+        <div class="welcome-content">
+          <p>
+            Oil and gas workplaces can involve equipment, chemicals, pressure
+            systems, working at heights and other activities that require proper
+            safety precautions.
+          </p>
+
+          <p>
+            Understanding workplace hazards and following approved safety
+            procedures can help reduce risks. Everyone has a responsibility to
+            pay attention to their surroundings and report unsafe conditions.
+          </p>
+        </div>
+      </section>
+
+      <section class="featured-section" id="safety-resources">
+        <div class="section-heading">
+          <p class="eyebrow">SAFETY LEARNING RESOURCES</p>
+          <h2>Explore workplace safety topics</h2>
+          <p>
+            These introductory resources explain important safety concepts for
+            people interested in industrial and oilfield environments.
+          </p>
+        </div>
+
+        <div id="safety-resources-list" class="featured-resources">
+          <p>Loading workplace safety resources...</p>
+        </div>
+      </section>
+
+      <section class="topics-section">
+        <div class="section-heading">
+          <p class="eyebrow">A CONTINUOUS LEARNING JOURNEY</p>
+          <h2>Knowledge helps us make better decisions.</h2>
+          <p>
+            Learning about safety is an ongoing process. Always follow your
+            organisation's approved procedures and seek guidance from qualified
+            safety personnel before undertaking hazardous work.
+          </p>
+          <a href="digital-skills.html" class="button button-primary">
+            Explore Digital Skills
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <div>
+          <a href="index.html" class="footer-brand">
+            Oilfield Digital &amp; Safety Hub
+          </a>
+          <p>
+            Learning about technology and safety in the oil and gas industry.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="digital-skills.html">Digital Skills</a>
+          <a href="attributions.html">Attributions</a>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; <span id="current-year"></span> Oilfield Digital &amp; Safety
+            Hub
+          </p>
+          <p>Created by Agha Idam Walter | WDD231</p>
+          <p><a href="#" id="video-link">Project Demonstration Video</a></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

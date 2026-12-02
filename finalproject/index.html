@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="author" content="Agha Idam Walter" />
+    <meta
+      name="description"
+      content="Explore digital skills, technology careers and workplace safety information for people interested in the oil and gas industry."
+    />
+
+    <meta property="og:title" content="Oilfield Digital and Safety Hub" />
+    <meta
+      property="og:description"
+      content="Learn about digital skills, technology careers and workplace safety in the oil and gas industry."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="images/og-image.webp" />
+    <meta
+      property="og:url"
+      content="https://deh2o.github.io/wdd231/finalproject/"
+    />
+
+    <title>Home | Oilfield Digital &amp; Safety Hub</title>
+
+    <link rel="icon" href="images/favicon.png" type="image/png" />
+
+    <link
+      rel="preload"
+      as="image"
+      href="images/hero-image.webp"
+      fetchpriority="high"
+    />
+
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/large.css" />
+
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/main.js" type="module"></script>
+  </head>
+
+  <body>
+    <header>
+      <div class="header-content">
+        <a href="index.html" class="site-logo">
+          <img
+            src="images/logo.png"
+            class="logo-mark"
+            alt="Oilfield Digital and Safety Hub logo"
+          />
+          <span class="logo-name">
+            <strong>Oilfield Hub</strong>
+            <small>Digital Skills &amp; Safety</small>
+          </span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav id="main-navigation" aria-label="Main navigation">
+          <a href="index.html" class="active" aria-current="page">Home</a>
+          <a href="digital-skills.html">Digital Skills</a>
+          <a href="safety.html">Workplace Safety</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">BUILD YOUR KNOWLEDGE. PREPARE FOR THE INDUSTRY.</p>
+
+          <h1>Technology and safety are shaping the future of oil and gas.</h1>
+
+          <p class="hero-description">
+            The oil and gas industry is changing. Digital technology, data and
+            workplace safety knowledge are becoming increasingly important.
+            Start learning the skills and principles that can help you prepare
+            for this industry.
+          </p>
+
+          <div class="hero-links">
+            <a href="digital-skills.html" class="button button-primary">
+              Explore Digital Skills
+            </a>
+
+            <a href="safety.html" class="button button-outline">
+              Learn About Safety
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="welcome-section">
+        <div class="section-heading">
+          <p class="eyebrow">WELCOME</p>
+          <h2>Understanding the industry starts with learning.</h2>
+        </div>
+
+        <div class="welcome-content">
+          <p>
+            Working in the oil and gas sector involves more than understanding
+            petroleum operations. Technology now supports activities such as
+            equipment monitoring, reporting, data analysis, automation and
+            decision-making.
+          </p>
+
+          <p>
+            At the same time, safety remains a fundamental part of every
+            operation. This website brings together introductory learning
+            materials to help students, beginners and interested individuals
+            understand these areas.
+          </p>
+        </div>
+      </section>
+
+      <section class="topics-section">
+        <div class="section-heading">
+          <p class="eyebrow">EXPLORE THE HUB</p>
+          <h2>What would you like to learn?</h2>
+          <p>
+            Start with an area that interests you and explore the available
+            learning resources.
+          </p>
+        </div>
+
+        <div class="topic-grid">
+          <article class="topic-item">
+            <span class="topic-number">01</span>
+            <h3>Digital Skills</h3>
+            <p>
+              Learn about programming, data analytics, automation and other
+              digital skills used across the oil and gas industry.
+            </p>
+            <a href="digital-skills.html">Explore digital skills &rarr;</a>
+          </article>
+
+          <article class="topic-item">
+            <span class="topic-number">02</span>
+            <h3>Technology Careers</h3>
+            <p>
+              Discover technology-related career paths and understand how
+              digital professionals contribute to industrial operations.
+            </p>
+            <a href="digital-skills.html">Explore career resources &rarr;</a>
+          </article>
+
+          <article class="topic-item">
+            <span class="topic-number">03</span>
+            <h3>Workplace Safety</h3>
+            <p>
+              Understand basic safety principles, personal protective equipment,
+              hazard awareness and risk assessment.
+            </p>
+            <a href="safety.html">Explore safety topics &rarr;</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="featured-section">
+        <div class="section-heading">
+          <p class="eyebrow">KEEP LEARNING</p>
+          <h2>Find something useful to explore.</h2>
+          <p>
+            Browse our learning resources and save the ones you would like to
+            revisit.
+          </p>
+        </div>
+
+        <div id="featured-resources" class="featured-resources">
+          <p>Loading learning resources...</p>
+        </div>
+
+        <p class="section-link">
+          <a href="digital-skills.html">View all learning resources &rarr;</a>
+        </p>
+      </section>
+
+      <section class="saved-resources section-padding">
+        <div class="section-heading">
+          <p class="section-label">YOUR LEARNING LIBRARY</p>
+          <h2>My Saved Resources</h2>
+          <p>Keep track of the learning resources you want to revisit.</p>
+        </div>
+
+        <div id="saved-resources-list" class="resource-grid">
+          <p>You have not saved any resources yet.</p>
+        </div>
+      </section>
+
+      <section class="suggestion-section">
+        <div class="suggestion-content">
+          <p class="eyebrow">YOUR INPUT MATTERS</p>
+          <h2>What would you like to learn about?</h2>
+          <p>
+            Have a topic related to digital technology or workplace safety that
+            you would like us to cover? Send a suggestion.
+          </p>
+        </div>
+
+        <form action="form-action.html" method="get" class="suggestion-form">
+          <div class="form-group">
+            <label for="visitor-name">Your name</label>
+            <input
+              type="text"
+              id="visitor-name"
+              name="name"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="visitor-email">Email address</label>
+            <input
+              type="email"
+              id="visitor-email"
+              name="email"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="topic-category">Topic category</label>
+            <select id="topic-category" name="category" required>
+              <option value="">Choose a category</option>
+              <option value="digital-skills">Digital Skills</option>
+              <option value="technology-careers">Technology Careers</option>
+              <option value="workplace-safety">Workplace Safety</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="topic-message">Your suggestion</label>
+            <textarea
+              id="topic-message"
+              name="message"
+              rows="4"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="button button-primary">
+            Submit Suggestion
+          </button>
+        </form>
+      </section>
+
+      <dialog id="resource-dialog" class="resource-dialog">
+        <div class="dialog-content">
+          <button
+            type="button"
+            id="close-dialog"
+            class="dialog-close"
+            aria-label="Close dialog"
+          >
+            &times;
+          </button>
+
+          <p id="dialog-category" class="resource-category"></p>
+
+          <h2 id="dialog-title"></h2>
+
+          <p id="dialog-description"></p>
+
+          <button
+            type="button"
+            id="save-resource"
+            class="button button-primary"
+          >
+            Save Resource
+          </button>
+          <p id="save-message" aria-live="polite"></p>
+        </div>
+      </dialog>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <div>
+          <a href="index.html" class="footer-brand"
+            >Oilfield Digital &amp; Safety Hub</a
+          >
+          <p>
+            Learning about technology and safety in the oil and gas industry.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <a href="digital-skills.html">Digital Skills</a>
+          <a href="safety.html">Workplace Safety</a>
+          <a href="attributions.html">Attributions</a>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; <span id="current-year"></span> Oilfield Digital &amp; Safety
+            Hub
+          </p>
+          <p>Created by Agha Idam Walter | WDD231</p>
+          <p><a href="#" id="video-link">Project Demonstration Video</a></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
