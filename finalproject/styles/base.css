@@ -93,13 +93,7 @@ header {
 .logo-mark {
     width: 45px;
     height: 45px;
-    display: grid;
-    place-items: center;
-    background-color: var(--orange);
-    color: var(--white);
-    font-weight: bold;
-    font-size: 1.1rem;
-    border-radius: 4px;
+    object-fit: contain;
 }
 
 .logo-name {
@@ -514,11 +508,6 @@ footer {
     cursor: pointer;
 }
 
-.dialog-close:focus-visible {
-    outline: 3px solid var(--orange);
-    outline-offset: 3px;
-}
-
 
 /* Saved resources section */
 .saved-resources {
@@ -552,7 +541,7 @@ footer {
     grid-column: 1 / -1;
     text-align: center;
     padding: 1.5rem;
-    background-color: white;
+    background-color: var(--white);
     border-radius: 8px;
     color: var(--charcoal);
 }
