@@ -242,7 +242,7 @@ nav a.active {
 
 .button-primary {
     background-color: var(--orange);
-    color: var(--navy);
+    color: var(--charcoal);
 }
 
 .button-primary:hover {
@@ -372,7 +372,7 @@ nav a.active {
 }
 
 .resource-category {
-    color: var(--border);
+    color: var(--orange-dark);
     font-size: 0.8rem;
     font-weight: 700;
     text-transform: uppercase;
