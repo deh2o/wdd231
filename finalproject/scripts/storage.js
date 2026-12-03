@@ -49,10 +49,6 @@ export function isResourceSaved(resourceId) {
     });
 }
 
-
- 
-// Display saved resources on the homepage.
-
 // Display saved resources on the homepage.
 export function displaySavedResources() {
     const savedContainer = document.querySelector("#saved-resources-list");
